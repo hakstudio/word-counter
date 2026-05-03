@@ -31,15 +31,12 @@ def analyze_text(file_path):
         top_words = dict(word_freq.most_common(5))
 
         stats = {
-            "file_name": os.path.basename(file_path),
             "statistics": {
                 "word_count": word_count,
                 "character_count": {
                     "with_spaces": char_count_with_spaces,
                     "without_spaces": char_count_without_spaces
-                },
-                "sentence_count": sentence_count,
-                "top_5_frequent_words": top_words
+                }
             }
         }
         return stats
@@ -51,12 +48,10 @@ if __name__ == "__main__":
     input_file = "input.txt"
     results = analyze_text(input_file)
     
-    # Print results as formatted JSON
-    print(json.dumps(results, indent=4, ensure_ascii=False))
+    # AI Efficient Output (Compact JSON)
+    print(json.dumps(results, ensure_ascii=False))
 
-    # Also save to a json file
+    # Save for reference
     output_file = "stats.json"
     with open(output_file, 'w', encoding='utf-8') as f:
         json.dump(results, f, indent=4, ensure_ascii=False)
-    
-    print(f"\nStatistics saved to {output_file}")

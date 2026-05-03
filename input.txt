@@ -1,4 +1,5 @@
-Python is a powerful and versatile programming language. 
-It is widely used in web development, data science, artificial intelligence, and more.
-This simple text file is used to test our word counter program. 
-Happy coding with Python!
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut gravida metus elit, ut semper mi maximus vitae. Mauris convallis, velit quis ultricies tincidunt, magna ex cursus elit, ac facilisis augue nunc eleifend augue. Vestibulum id massa sed nunc feugiat vestibulum eu a tortor. In egestas ut metus id pellentesque. Nulla et eros elementum, convallis nunc sed, bibendum sem. Integer non sem diam. Integer placerat dolor ligula, nec laoreet sem placerat in. Etiam non nunc tellus. Morbi ullamcorper id erat mattis consectetur. Nam eros elit, molestie in posuere eget, finibus ut purus. Curabitur ut ipsum in nunc vulputate laoreet. Phasellus dignissim ut nisl ac egestas.
+
+Integer accumsan felis a neque fermentum rhoncus. Nunc cursus nunc eu velit vehicula sollicitudin ut nec sapien. Curabitur et vulputate tortor. Proin facilisis, lorem vitae consectetur pellentesque, tellus erat pretium turpis, id varius lectus purus ac lorem. Praesent vel pulvinar quam, at auctor dolor. Suspendisse tincidunt mi quis est cursus interdum. Mauris sit amet mollis erat. Maecenas ultricies suscipit auctor. Duis ullamcorper massa mi, ac ornare nisi aliquam in. Vivamus eleifend sem sed nisl commodo vulputate finibus nec massa. Vestibulum blandit augue tincidunt, auctor purus in, luctus augue. Etiam at orci cursus, dignissim risus in, finibus ipsum. Proin rutrum gravida massa non condimentum. Suspendisse luctus velit sed tincidunt feugiat.
+
+Maecenas felis eros, dapibus id felis at, eleifend mattis nisl. Vivamus et erat nec purus pretium facilisis in a purus. Quisque luctus dapibus tortor, eget euismod mi pretium a. Donec in egestas ex, eu vulputate ligula. Praesent.
