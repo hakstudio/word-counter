@@ -1,0 +1,18 @@
+{
+    "file_name": "input.txt",
+    "statistics": {
+        "word_count": 37,
+        "character_count": {
+            "with_spaces": 236,
+            "without_spaces": 197
+        },
+        "sentence_count": 4,
+        "top_5_frequent_words": {
+            "is": 3,
+            "python": 2,
+            "and": 2,
+            "used": 2,
+            "a": 1
+        }
+    }
+}
